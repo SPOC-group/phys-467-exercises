@@ -1,0 +1,13 @@
+# Dependencies for the current 2026 tutorials and local tutorial notebooks.
+numpy==2.4.2
+scipy==1.17.0
+matplotlib==3.10.8
+scikit-learn==1.8.0
+pandas==3.0.2
+seaborn>=0.13,<0.14
+tqdm==4.67.3
+openpyxl>=3.1,<4
+# Supplies FFmpeg for the video export in the Matplotlib tutorial.
+imageio-ffmpeg>=0.6,<0.7
+ipykernel==7.1.0
+jupyterlab==4.5.3
